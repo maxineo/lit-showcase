@@ -1,0 +1,16 @@
+{
+  "compilerOptions": {
+    "useDefineForClassFields": false,
+    "noImplicitAny": true,
+    "outDir": "dist",
+    "module": "ESNext",
+    "target": "es2015",
+    "allowJs": true,
+    "moduleResolution": "node",
+    "esModuleInterop": false,
+    "allowSyntheticDefaultImports": true,
+    "composite": true,
+    "experimentalDecorators": true,
+  },
+  "include": ["src"]
+}
